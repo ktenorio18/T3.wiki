@@ -30,7 +30,7 @@ Despues de crear el proyecto importa los siguientes librerias que son express , 
 	sudo apt update
 	sudo apt install postgresql postgresql-contrib
 
-Script de la base de datos
+# Script de la base de datos
 
 CREATE DATABASE tarea3;
 
